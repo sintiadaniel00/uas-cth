@@ -8,7 +8,7 @@ package com.mycompany.pbopraktik11;
  *
  * @author LENOVO
  */
-public class PboPraktik11 {
+public class PboPraktik11 { //cobacoba test git hub
 
     public static void main(String[] args) {
         System.out.println("******UNIVERSITAS SATYA TERRA BHINNEKA******");
